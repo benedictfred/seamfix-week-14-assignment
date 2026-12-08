@@ -10,9 +10,7 @@ export const MAX_PASSWORD_CHANGES = 3;
 export const RESTRICTION_WINDOW_MS = 4 * 60 * 60 * 1000;
 
 interface ChangeRecord {
-  /** Timestamps of successful changes inside the current 4-hour window. */
   changes: number[];
-  /** Set once the limit is reached; no changes allowed until this time. */
   lockedUntil?: number;
 }
 
